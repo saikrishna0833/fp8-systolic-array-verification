@@ -28,3 +28,12 @@ at Arizona State University.
 ## Tools
 
 SystemVerilog · UVM · SystemVerilog Assertions · Synopsys VCS · Verilator · Surfer
+
+## Source and simulation evidence
+
+- [Part 1 — APB verification and DONE readback](Verification/PART_1/)
+- [Part 2 — Self-checking test, 64/64 matched](Verification/PART_2/seed-17-pass.log)
+- [Part 3 — Assertions and injected-fault results](Verification/PART_3/c-write-fault.log)
+
+The SystemVerilog files are selected verification source excerpts.
+Rebuilding the full simulations requires the course RTL, APB VIP, and simulator setup.
