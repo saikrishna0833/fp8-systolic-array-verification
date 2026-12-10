@@ -1,0 +1,13 @@
+FAULT_INJECT: forcing C data unknown for one write cycle
+Error: "matmul_assertions.sv", 34: testbench.dut.u_matmul_assertions.A_C_WRITE_PAYLOAD_KNOWN: at time 535
+A_C_WRITE_PAYLOAD_KNOWN: unknown address or data on a C write
+FAULT_INJECT: released C data
+[C_MISMATCH] C[4][4] bank=0 addr=0x090 expected=0x54 actual=0xxx
+[C_MISMATCH] C[5][4] bank=0 addr=0x090 expected=0x40 actual=0xxx
+[C_MISMATCH] C[6][4] bank=0 addr=0x090 expected=0x48 actual=0xxx
+[C_MISMATCH] C[7][4] bank=0 addr=0x090 expected=0x48 actual=0xxx
+[C_MISMATCH] C[4][0] bank=1 addr=0x090 expected=0x48 actual=0xxx
+[C_MISMATCH] C[5][0] bank=1 addr=0x090 expected=0x40 actual=0xxx
+[C_MISMATCH] C[6][0] bank=1 addr=0x090 expected=0x40 actual=0xxx
+[C_MISMATCH] C[7][0] bank=1 addr=0x090 expected=0x48 actual=0xxx
+UVM_ERROR :    8

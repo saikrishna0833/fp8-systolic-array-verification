@@ -1,0 +1,10 @@
+[APB_WRITE] addr=0x004 data=0x0000
+[APB_WRITE] addr=0x006 data=0x0040
+[APB_WRITE] addr=0x008 data=0x0080
+[APB_WRITE] addr=0x00a data=0x0008
+[APB_WRITE] addr=0x00c data=0x0008
+[APB_WRITE] addr=0x00e data=0x0008
+[APB_WRITE] addr=0x000 data=0x0001
+[APB_READ] addr=0x002 data=0x8000
+[PART1] DONE bit asserted
+[APB_WRITE]     7
